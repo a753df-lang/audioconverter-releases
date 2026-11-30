@@ -1,8 +1,8 @@
 {
   "version": "1.0.4",
   "file": "AudioConverter_Setup_v1.0.4.exe",
-  "size": 51962715,
-  "sha256": "1f8442943ed377727caa154f9407421c3e2c8091394fec0defb54f9a63d67b8c",
+  "size": 51970799,
+  "sha256": "a235536a391e5cc6aa8fd9ac29eca83b2e80aacce7aa1459771783fb4c5e6eaa",
   "parts": [
     "AudioConverter_Setup_v1.0.4.part00.bin",
     "AudioConverter_Setup_v1.0.4.part01.bin",
@@ -12,5 +12,5 @@
     "AudioConverter_Setup_v1.0.4.part05.bin"
   ],
   "notes": "· 태그 유지가 켜져 있으면 모든 포맷(WAV 제외)에서 태그·아트워크가 같이 옮겨지도록 수정\n  (AIFF 태그·아트워크 사라짐, 아트워크 있는 파일의 M4A 변환 실패, OGG 아트워크 빠짐 해결)\n· AAC(M4A) 최고음질 320kbps 추가 (기본값)\n· 무손실 ALAC(M4A) 포맷 추가",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
 }
