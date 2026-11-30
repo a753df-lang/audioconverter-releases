@@ -1,16 +1,16 @@
 {
-  "version": "1.0.3",
-  "file": "AudioConverter_Setup_v1.0.3.exe",
-  "size": 51960582,
-  "sha256": "81e51a1ce3cb17a0a7fa92f3fe799f66182340f4511b90dceef2f31d74f77111",
+  "version": "1.0.4",
+  "file": "AudioConverter_Setup_v1.0.4.exe",
+  "size": 51962715,
+  "sha256": "1f8442943ed377727caa154f9407421c3e2c8091394fec0defb54f9a63d67b8c",
   "parts": [
-    "AudioConverter_Setup_v1.0.3.part00.bin",
-    "AudioConverter_Setup_v1.0.3.part01.bin",
-    "AudioConverter_Setup_v1.0.3.part02.bin",
-    "AudioConverter_Setup_v1.0.3.part03.bin",
-    "AudioConverter_Setup_v1.0.3.part04.bin",
-    "AudioConverter_Setup_v1.0.3.part05.bin"
+    "AudioConverter_Setup_v1.0.4.part00.bin",
+    "AudioConverter_Setup_v1.0.4.part01.bin",
+    "AudioConverter_Setup_v1.0.4.part02.bin",
+    "AudioConverter_Setup_v1.0.4.part03.bin",
+    "AudioConverter_Setup_v1.0.4.part04.bin",
+    "AudioConverter_Setup_v1.0.4.part05.bin"
   ],
-  "notes": "· 바탕화면 · 시작 메뉴 아이콘이 새 아이콘으로 바로 바뀌도록 수정",
-  "date": "2026-11-08"
+  "notes": "· 태그 유지가 켜져 있으면 모든 포맷(WAV 제외)에서 태그·아트워크가 같이 옮겨지도록 수정\n  (AIFF 태그·아트워크 사라짐, 아트워크 있는 파일의 M4A 변환 실패, OGG 아트워크 빠짐 해결)\n· AAC(M4A) 최고음질 320kbps 추가 (기본값)\n· 무손실 ALAC(M4A) 포맷 추가",
+  "date": "2026-11-30"
 }
